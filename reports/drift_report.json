@@ -1,0 +1,13 @@
+{
+    "reference_samples": 5169,
+    "current_samples": 20,
+    "reference_average_length": 79.34,
+    "current_average_length": 273.0,
+    "psi": 12.34415688543597,
+    "drift_status": "SIGNIFICANT DRIFT",
+    "thresholds": {
+        "stable": 0.1,
+        "significant_drift": 0.25
+    },
+    "note": "Current data is simulated to demonstrate input drift detection."
+}

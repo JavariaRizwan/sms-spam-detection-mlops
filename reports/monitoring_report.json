@@ -1,0 +1,10 @@
+{
+    "total_requests": 30,
+    "failed_requests": 10,
+    "error_rate_percent": 33.33333333333333,
+    "average_latency_ms": 3.104666666666667,
+    "p95_latency_ms": 5.1610000000000005,
+    "alerts": [
+        "HIGH ERROR RATE"
+    ]
+}
